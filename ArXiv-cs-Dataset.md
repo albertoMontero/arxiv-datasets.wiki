@@ -1,4 +1,4 @@
-Alberto Montero
+Contributors: Alberto Montero
 
 # Structure of project
 ## arxiv-cs
